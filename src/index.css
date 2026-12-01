@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    font-family: 'Plus Jakarta Sans', 'Nunito', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: 'Fredoka', 'Nunito', ui-rounded, system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Custom soft scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 228, 235, 0.45);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(244, 114, 182, 0.45);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(244, 114, 182, 0.7);
+}
+
+/* Board game subtle wood/pastel embossed frame */
+.board-frame-shadow {
+  box-shadow:
+    0 20px 50px -15px rgba(225, 29, 72, 0.18),
+    0 8px 20px -8px rgba(190, 24, 93, 0.12),
+    inset 0 2px 4px rgba(255, 255, 255, 0.9);
+}
+
+.tile-inset {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.75);
+}
+
+@keyframes pawnHop {
+  0% {
+    transform: translate(-50%, -50%) scale(1);
+  }
+  50% {
+    transform: translate(-50%, -74%) scale(1.18);
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+.animate-pawn-hop {
+  animation: pawnHop 0.26s ease-out;
+}
