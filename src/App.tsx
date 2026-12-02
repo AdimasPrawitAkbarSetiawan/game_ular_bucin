@@ -20,6 +20,7 @@ import { LandingPage } from './components/LandingPage';
 import { Scoreboard } from './components/Scoreboard';
 import { SettingsModal } from './components/SettingsModal';
 import { SpecialEffectModal } from './components/SpecialEffectModal';
+import { WelcomeSplash } from './components/WelcomeSplash';
 import { WinnerModal } from './components/WinnerModal';
 import { LADDER_MAP, SNAKE_MAP, TILE_BY_NUMBER } from './data/boardConfig';
 import { SPECIAL_META } from './data/specialChallenges';
@@ -67,6 +68,7 @@ export function App() {
   );
 
   // Screen & Modals
+  const [showSplash, setShowSplash] = useState(true);
   const [screen, setScreen] = useState<'landing' | 'playing'>('landing');
   const [isHowToPlayOpen, setIsHowToPlayOpen] = useState(false);
   const [isSettingsOpen, setIsSettingsOpen] = useState(false);
@@ -725,6 +727,10 @@ export function App() {
     <div
       className={`min-h-screen w-full flex flex-col bg-gradient-to-br ${theme.pageBg} text-slate-800 relative transition-colors duration-500`}
     >
+      {showSplash && (
+        <WelcomeSplash theme={theme} onFinish={() => setShowSplash(false)} />
+      )}
+
       <FloatingHearts />
 
       <div className="flex-1 flex flex-col">
