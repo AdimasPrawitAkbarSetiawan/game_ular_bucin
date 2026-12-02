@@ -139,12 +139,70 @@
   }
 }
 
+@keyframes snakeSlither {
+  0%, 100% {
+    transform: translateY(0px) rotate(-3deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(4deg);
+  }
+}
+
+@keyframes coupleHappy {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+  }
+  50% {
+    transform: translateY(-5px) scale(1.03);
+  }
+}
+
+@keyframes heartPop {
+  0%, 100% {
+    transform: translateY(0px) scale(0.92);
+    opacity: 0.75;
+  }
+  50% {
+    transform: translateY(-7px) scale(1.18);
+    opacity: 1;
+  }
+}
+
+@keyframes ladderSway {
+  0%, 100% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(4deg);
+  }
+}
+
 .splash-fade-up {
   animation: splashFadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .splash-fade-in {
   animation: splashFadeIn 0.75s ease-out both;
+}
+
+.splash-snake-slither {
+  transform-origin: center bottom;
+  animation: snakeSlither 2.4s ease-in-out infinite;
+}
+
+.splash-couple-happy {
+  transform-origin: center bottom;
+  animation: coupleHappy 2.1s ease-in-out infinite;
+}
+
+.splash-heart-pop {
+  transform-origin: center;
+  animation: heartPop 1.6s ease-in-out infinite;
+}
+
+.splash-ladder-sway {
+  transform-origin: center bottom;
+  animation: ladderSway 2.8s ease-in-out infinite;
 }
 
 .splash-wave {
@@ -164,7 +222,11 @@
   .splash-fade-up,
   .splash-fade-in,
   .splash-wave,
-  .splash-btn-pulse {
+  .splash-btn-pulse,
+  .splash-snake-slither,
+  .splash-couple-happy,
+  .splash-heart-pop,
+  .splash-ladder-sway {
     animation: none !important;
     opacity: 1 !important;
     transform: none !important;
