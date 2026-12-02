@@ -34,7 +34,7 @@ export const HowToPlayModal: React.FC<HowToPlayModalProps> = ({ isOpen, onClose 
               Cara Bermain ❤️
             </h2>
             <p className="text-xs text-rose-500 font-medium">
-              Our Little Adventure — Couple Snakes &amp; Ladders
+              Love Ladders: Truth or Dare — Couple Snakes &amp; Ladders
             </p>
           </div>
           <button

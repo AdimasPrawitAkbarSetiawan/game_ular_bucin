@@ -779,7 +779,7 @@ export function App() {
                 </button>
                 <div className="min-w-0">
                   <h1 className="font-display font-bold text-base sm:text-xl bg-gradient-to-r from-rose-600 to-pink-500 bg-clip-text text-transparent truncate flex items-center gap-1.5">
-                    <span>Our Little Adventure</span>
+                    <span>Love Ladders: Truth or Dare</span>
                     <Heart className="w-4 h-4 text-rose-500 fill-rose-500 shrink-0 hidden sm:inline" />
                   </h1>
                   <p className="text-[10px] sm:text-xs text-slate-500 font-medium hidden sm:block">

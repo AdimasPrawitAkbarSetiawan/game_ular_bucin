@@ -97,7 +97,7 @@ export const WelcomeSplash: React.FC<WelcomeSplashProps> = ({ theme, onFinish })
       >
         <span className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-white/80 backdrop-blur-sm border border-rose-200/80 shadow-sm text-rose-600 text-xs sm:text-sm font-bold">
           <span>❤️</span>
-          <span>Our Little Adventure</span>
+          <span>Love Ladders: Truth or Dare</span>
         </span>
       </div>
 

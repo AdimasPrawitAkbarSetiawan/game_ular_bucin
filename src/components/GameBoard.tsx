@@ -128,7 +128,7 @@ export const GameBoard: React.FC<GameBoardProps> = ({
       <div className="flex items-center justify-between px-2 pb-2 text-[10px] sm:text-xs font-bold text-rose-700/80">
         <span className="flex items-center gap-1">
           <span>❤️</span>
-          <span className="font-display tracking-wide">OUR LITTLE ADVENTURE</span>
+          <span className="font-display tracking-wide">LOVE LADDERS: TRUTH OR DARE</span>
         </span>
         <span className="hidden sm:inline text-rose-600/70 italic font-medium">
           100 Steps, Countless Memories
