@@ -10,6 +10,7 @@ import {
   VolumeX,
 } from 'lucide-react';
 import { ChallengeModal } from './components/ChallengeModal';
+import { CreditFooter } from './components/CreditFooter';
 import { CustomQuestionsModal } from './components/CustomQuestionsModal';
 import { DiceRoller } from './components/DiceRoller';
 import { FloatingHearts } from './components/FloatingHearts';
@@ -722,10 +723,11 @@ export function App() {
 
   return (
     <div
-      className={`min-h-screen w-full bg-gradient-to-br ${theme.pageBg} text-slate-800 relative transition-colors duration-500`}
+      className={`min-h-screen w-full flex flex-col bg-gradient-to-br ${theme.pageBg} text-slate-800 relative transition-colors duration-500`}
     >
       <FloatingHearts />
 
+      <div className="flex-1 flex flex-col">
       {screen === 'landing' ? (
         <LandingPage
           player1Name={player1Name}
@@ -885,6 +887,9 @@ export function App() {
           </main>
         </div>
       )}
+      </div>
+
+      <CreditFooter />
 
       {/* Modals */}
       <HowToPlayModal
